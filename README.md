@@ -38,6 +38,7 @@ Contributions to this repository are very welcome! If you have come across relev
 > Grouped by the **year in each line’s tag** (arXiv announcement date as `YYYY/MM/DD`, or the venue year for conference entries). Within each group, newer dates appear first.
 
 ### 2026
+- [*arXiv 2026/12/22*] **Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation** [[PDF](https://arxiv.org/pdf/2612.36522)][[Code](https://github.com/aim-uofa/MOPD-Bench)][[Website](https://aim-uofa.github.io/MOPD-Bench/)]![GitHub Repo stars](https://img.shields.io/github/stars/aim-uofa/MOPD-Bench?style=social)
 - [*arXiv 2026/04/09*] **On-Policy Distillation of Language Models for Autonomous Vehicle Motion Planning** [[PDF](https://arxiv.org/pdf/2604.07944)]
 - [*arXiv 2026/04/09*] **PACED: Distillation and On-Policy Self-Distillation at the Frontier of Student Competence** [[PDF](https://arxiv.org/pdf/2603.11178)]
 - [*arXiv 2026/04/06*] **DP-OPD: Differentially Private On-Policy Distillation for Language Models** [[PDF](https://arxiv.org/pdf/2604.04461)]
